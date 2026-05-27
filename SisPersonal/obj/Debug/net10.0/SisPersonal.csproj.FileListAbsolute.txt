@@ -1,0 +1,14 @@
+C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\bin\Debug\net10.0\SisPersonal.exe
+C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\bin\Debug\net10.0\SisPersonal.deps.json
+C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\bin\Debug\net10.0\SisPersonal.runtimeconfig.json
+C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\bin\Debug\net10.0\SisPersonal.dll
+C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\bin\Debug\net10.0\SisPersonal.pdb
+C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\obj\Debug\net10.0\SisPersonal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\obj\Debug\net10.0\SisPersonal.AssemblyInfoInputs.cache
+C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\obj\Debug\net10.0\SisPersonal.AssemblyInfo.cs
+C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\obj\Debug\net10.0\SisPersonal.csproj.CoreCompileInputs.cache
+C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\obj\Debug\net10.0\SisPersonal.dll
+C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\obj\Debug\net10.0\refint\SisPersonal.dll
+C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\obj\Debug\net10.0\SisPersonal.pdb
+C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\obj\Debug\net10.0\SisPersonal.genruntimeconfig.cache
+C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\obj\Debug\net10.0\ref\SisPersonal.dll
