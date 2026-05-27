@@ -12,3 +12,4 @@ C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\obj\Debug\net10.0\refint\SisPers
 C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\obj\Debug\net10.0\SisPersonal.pdb
 C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\obj\Debug\net10.0\SisPersonal.genruntimeconfig.cache
 C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\obj\Debug\net10.0\ref\SisPersonal.dll
+C:\Users\reype\tl1-tp7-2026-sahdban\SisPersonal\obj\Debug\net10.0\SisPersonal.sourcelink.json

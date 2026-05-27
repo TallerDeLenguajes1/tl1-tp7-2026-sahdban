@@ -11,7 +11,8 @@ bool continuar = true;
 while (continuar)
 {
     Console.Write("Ingrese operación (+, -, *, /, limpiar) o 'salir': ");
-    string? operacion = Console.ReadLine().Trim().ToLower();
+    string? operacion = Console.ReadLine();
+    if (!string.IsNullOrEmpty(operacion)) operacion.Trim().ToLower();
     if (operacion == "salir")
     {
         continuar = false;
